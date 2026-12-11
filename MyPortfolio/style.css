@@ -188,3 +188,83 @@
           margin:0 auto
         }
       }
+      
+/* Light Mode */
+
+.light-mode {
+    background-color: #f5f7fb;
+    color: #151515;
+}
+
+.light-mode header,
+.light-mode footer {
+    background-color: #ffffff;
+}
+
+.light-mode header h1 {
+    color: #0284c7;
+}
+
+.light-mode nav a {
+    color: #151515;
+}
+
+.light-mode nav a:hover {
+    color: #0284c7;
+}
+
+.light-mode section {
+    background-color: #f5f7fb;
+}
+
+.light-mode section h2 {
+    color: #b45309;
+}
+
+.light-mode section p,
+.light-mode ul,
+.light-mode li {
+    color: #334155;
+}
+
+.light-mode .project-card,
+.light-mode .skill-list li {
+    background-color: #ffffff;
+    border-color: #d1d5db;
+}
+
+.light-mode .project-card h3 {
+    color: #0284c7;
+}
+
+.light-mode .project-card p {
+    color: #334155;
+}
+
+.light-mode .project-card:hover {
+    background-color: #eaf6ff;
+}
+
+.light-mode form input,
+.light-mode form textarea {
+    background-color: #ffffff;
+    color: #151515;
+    border-color: #cbd5e1;
+}
+
+.light-mode form input:focus,
+.light-mode form textarea:focus {
+    background-color: #ffffff;
+    color: #151515;
+    border-color: #0284c7;
+}
+
+.light-mode footer p {
+    color: #475569;
+}
+.custom-background{
+  background-color:#1e3a5f;
+}
+.light-mode.custom-background section{
+  background-color:#dbeafe;
+}
