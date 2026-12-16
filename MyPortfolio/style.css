@@ -268,3 +268,16 @@
 .light-mode.custom-background section{
   background-color:#dbeafe;
 }
+#backToTop {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 12px 18px;
+    background: #38bdf8;
+    color: #0b1020;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    z-index: 1000;
+}
